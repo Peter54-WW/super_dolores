@@ -35,6 +35,9 @@ Evidencia del ciclo TDD
 
 Las pruebas de test/ se escribieron antes que el código. Al correr flutter test con lib/ todavía vacía, nada compila.
 
+![](capturas/error_01_rojo_no_compila.png)
+
+
 2. Error real atrapado por una prueba.
 
 Aquí la prueba que falló fue la del manual. En "1 punto por cada $10 en compras y viajes" espera:
@@ -46,6 +49,9 @@ Aquí la prueba que falló fue la del manual. En "1 punto por cada $10 en compra
 expect(l.puntos('u1'), 5 + 8);       // el manual olvidó su propia regla
 
 Pero la regla 2 del mismo manual da +50 por usar 2 servicios distintos en la semana (comercio y transporte), así que el motor, que está bien, dio 63.
+
+![](capturas/error_02_prueba_del_manual.png)
+
 
 Corrección (en la prueba, no en el código):
 
